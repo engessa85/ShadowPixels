@@ -1,0 +1,44 @@
+# Allow only the files required to run ShadowPixels.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/run_app.bat
+!/app.py
+!/dashboard_ui.py
+!/capacity_testing_ui.py
+
+# Python modules
+!/core/
+/core/*
+!/core/*.py
+
+# Streamlit configuration
+!/.streamlit/
+/.streamlit/*
+!/.streamlit/config.toml
+
+# CNN checkpoint used by the app
+!/models/
+/models/*
+!/models/residual_bn090_best.keras
+
+# Overview inputs and built-in demo images
+!/evidence/
+/evidence/*
+!/evidence/cnn/
+/evidence/cnn/*
+!/evidence/cnn/test_metrics.json
+!/evidence/simple_results_peppers/
+/evidence/simple_results_peppers/*
+!/evidence/simple_results_peppers/results.csv
+!/evidence/dataset_100/
+/evidence/dataset_100/*
+!/evidence/dataset_100/test/
+/evidence/dataset_100/test/*
+!/evidence/dataset_100/test/cover/
+/evidence/dataset_100/test/cover/*
+!/evidence/dataset_100/test/cover/*.png
+!/evidence/dataset_100/test/stego/
+/evidence/dataset_100/test/stego/*
+!/evidence/dataset_100/test/stego/*.png
