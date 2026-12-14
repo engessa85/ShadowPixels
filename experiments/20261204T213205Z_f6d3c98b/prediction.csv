@@ -1,0 +1,2 @@
+stego_score,cover_score,predicted,label,processing_seconds,model,dimensions
+0.08878086507320404,0.911219134926796,0,Cover,4.664841199992225,residual_bn090_best.keras,256 × 256 RGB

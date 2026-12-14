@@ -1,0 +1,2 @@
+mse,psnr_db,ssim,changed_pixels,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged,tx_seconds,rx_seconds,bytes_match,crc32_pass
+0.0023040771484375,74.50583344198441,0.9999939946014305,158,3,True,True,True,0.00161210005171597,0.06762020010501146,True,True

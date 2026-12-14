@@ -1,0 +1,16 @@
+{
+  "kind": "demo",
+  "python": "3.13.3",
+  "settings": {
+    "message_bytes": 16,
+    "model": "residual_bn090_best.keras",
+    "input_source": "Dataset cover",
+    "input_name": "0805.png",
+    "original_dimensions": "256 \u00d7 256 RGB",
+    "cover_dimensions": "256 \u00d7 256 RGB",
+    "prepared_before_embedding": false,
+    "prepare_if_needed": true,
+    "cnn_completed": true,
+    "psnr_target_db": 40
+  }
+}

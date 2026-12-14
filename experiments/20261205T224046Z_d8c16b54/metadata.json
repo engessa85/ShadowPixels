@@ -1,0 +1,7 @@
+{
+  "kind": "cnn",
+  "python": "3.13.3",
+  "settings": {
+    "model": "residual_bn090_best.keras"
+  }
+}

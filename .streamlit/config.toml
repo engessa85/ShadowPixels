@@ -1,0 +1,20 @@
+[server]
+address = "127.0.0.1"
+
+[client]
+# The appearance switch sends Streamlit's theme message to this same window.
+allowedOrigins = ["http://127.0.0.1:*", "http://localhost"]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#0a716d"
+backgroundColor = "#101a2a"
+secondaryBackgroundColor = "#1b2a3e"
+textColor = "#e8f0fa"
+font = "Segoe UI"
+paddingTop = "0.65rem"
+paddingBottom = "2rem"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,2 @@
+mse,psnr_db,ssim,changed_pixels,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged,tx_seconds,rx_seconds,bytes_match,crc32_pass,stego_score_change_pp
+0.0011189778645833333,77.64258865389066,0.99999978370513,92,3,True,True,True,0.0008200998418033123,0.04399619996547699,True,True,0.0031173229217529297

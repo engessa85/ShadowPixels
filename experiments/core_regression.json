@@ -1,0 +1,7 @@
+{
+  "pixels_match": 100,
+  "recovery_match": 100,
+  "capacity_match": 100,
+  "changed_pixels_match": 100,
+  "pairs": 100
+}

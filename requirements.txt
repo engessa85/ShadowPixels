@@ -1,0 +1,10 @@
+numpy
+Pillow
+scikit-image
+pandas
+matplotlib
+# Install a compatible TensorFlow release for CNN inference:
+tensorflow
+# The native appearance bridge is verified against this Streamlit release.
+streamlit~=1.68.0
+plotly>=5,<7

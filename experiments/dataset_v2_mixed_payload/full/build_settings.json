@@ -1,0 +1,135 @@
+{
+  "seed": 42,
+  "conditions": [
+    [
+      "008_bytes",
+      8,
+      false
+    ],
+    [
+      "041_bytes",
+      41,
+      false
+    ],
+    [
+      "100_bytes",
+      100,
+      false
+    ],
+    [
+      "001_percent",
+      1,
+      true
+    ],
+    [
+      "005_percent",
+      5,
+      true
+    ],
+    [
+      "010_percent",
+      10,
+      true
+    ],
+    [
+      "025_percent",
+      25,
+      true
+    ],
+    [
+      "050_percent",
+      50,
+      true
+    ],
+    [
+      "075_percent",
+      75,
+      true
+    ],
+    [
+      "100_percent",
+      100,
+      true
+    ]
+  ],
+  "patterns": {
+    "train": [
+      "Please bring the {object} to the {place} before {hour}.",
+      "Tomorrow we will check the {object} and meet at the {place}.",
+      "Keep a note of the {object} until the group returns at {hour}."
+    ],
+    "val": [
+      "During the workshop, place the {object} near the {place}.",
+      "After the lesson, compare the {object} with the record from {hour}.",
+      "Our next appointment is at {hour}. Bring the {object}."
+    ],
+    "test": [
+      "Remember where the {object} was stored after our visit to the {place}.",
+      "When the clock reads {hour}, leave the {object} beside the {place}.",
+      "Everyone received a copy of the notes on the {object} at {hour}."
+    ]
+  },
+  "short_patterns": {
+    "train": [
+      "Call me.",
+      "All set.",
+      "Go ahead",
+      "No rush.",
+      "Meet me.",
+      "On time."
+    ],
+    "val": [
+      "I'm out.",
+      "Good job",
+      "Try this",
+      "Keep it.",
+      "Over now"
+    ],
+    "test": [
+      "I'm home",
+      "See you!",
+      "Go first",
+      "Well met",
+      "Hold on."
+    ]
+  },
+  "words": [
+    [
+      "notebook",
+      "blue folder",
+      "map",
+      "camera",
+      "reading list",
+      "spare cable",
+      "toolbox"
+    ],
+    [
+      "library",
+      "lab",
+      "front desk",
+      "station",
+      "meeting room",
+      "garden gate"
+    ],
+    [
+      "nine",
+      "ten",
+      "noon",
+      "three",
+      "five"
+    ]
+  ],
+  "v1_checkpoint": "residual_bn090_best.keras",
+  "v1_source_reference": "evidence/dataset_100",
+  "source_screening_and_cover_preparation_seconds": 92.27648990019225,
+  "source_preparation": "256 x 256 RGB; centered fit with Lanczos; saved as PNG before embedding",
+  "split_percentages": [
+    70,
+    15,
+    15
+  ],
+  "duplicate_dhash_hamming_limit": 4,
+  "seed_derivation": "First eight bytes of SHA-256 of seed/split/source_id/condition",
+  "header_bits": 96,
+  "worker_processes": 4
+}

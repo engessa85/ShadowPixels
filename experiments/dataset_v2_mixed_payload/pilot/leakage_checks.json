@@ -1,0 +1,13 @@
+{
+  "sources": 5,
+  "expected_sample_rows": 55,
+  "distinct_source_ids": 5,
+  "distinct_source_png_hashes": 5,
+  "distinct_prepared_pixel_hashes": 5,
+  "v1_source_id_overlap": [],
+  "pilot_source_id_overlap": [],
+  "cross_split_samples": 0,
+  "duplicate_sample_keys": 0,
+  "published_png_inventory_matches_valid_rows": true,
+  "passed": true
+}

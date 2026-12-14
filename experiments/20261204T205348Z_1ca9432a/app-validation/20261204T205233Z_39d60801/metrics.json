@@ -1,0 +1,10 @@
+{
+  "mse": 11358.697291056314,
+  "psnr_db": 7.577518351044857,
+  "ssim": 0.16503922510410776,
+  "changed_pixels": 65536,
+  "max_blue_change": 250,
+  "red_unchanged": false,
+  "green_unchanged": false,
+  "blue_upper_bits_unchanged": false
+}

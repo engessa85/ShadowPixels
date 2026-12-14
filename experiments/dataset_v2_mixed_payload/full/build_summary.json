@@ -1,0 +1,41 @@
+{
+  "source": "D:\\VSCode\\temp\\shadowpixels-div2k-v2\\verified_full_sources",
+  "official_url": "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_HR.zip",
+  "dataset": "dataset_v2_mixed_payload",
+  "seed": 42,
+  "source_images": 500,
+  "excluded_candidates": 4,
+  "splits": [
+    {
+      "split": "train",
+      "cover": 350,
+      "stego": 3500,
+      "total": 3850
+    },
+    {
+      "split": "val",
+      "cover": 75,
+      "stego": 750,
+      "total": 825
+    },
+    {
+      "split": "test",
+      "cover": 75,
+      "stego": 750,
+      "total": 825
+    }
+  ],
+  "verification": {
+    "requested": 5000,
+    "valid": 5000,
+    "skipped": 0,
+    "failed": 0,
+    "message_recovery_passed": 5000,
+    "crc32_passed": 5000,
+    "channel_verification_passed": 5000
+  },
+  "leakage_passed": true,
+  "valid_png_bytes": 707504852,
+  "dataset_storage_bytes": 718716296,
+  "build_wall_seconds": 100.67083390010521
+}

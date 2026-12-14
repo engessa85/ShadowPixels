@@ -1,0 +1,7 @@
+{
+  "pre_resume_pngs_observed": 5487,
+  "pngs_with_unchanged_size_and_timestamp": 5487,
+  "verified_stego_checkpoint_rows_reused_by_successful_invocation": 5000,
+  "orphan_adoption_and_tamper_detection_tested_in_isolated_pilot_copy": true,
+  "windows_sharing_violation_retry_tested": true
+}

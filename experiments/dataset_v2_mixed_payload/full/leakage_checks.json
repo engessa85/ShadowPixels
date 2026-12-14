@@ -1,0 +1,17 @@
+{
+  "sources": 500,
+  "expected_sample_rows": 5500,
+  "distinct_source_ids": 500,
+  "distinct_source_png_hashes": 500,
+  "distinct_prepared_pixel_hashes": 500,
+  "v1_source_id_overlap": [],
+  "pilot_source_id_overlap": [],
+  "v1_prepared_pixel_hash_overlap": [],
+  "pilot_prepared_pixel_hash_overlap": [],
+  "pilot_original_png_hash_overlap": [],
+  "near_duplicate_pairs_within_build": 0,
+  "cross_split_samples": 0,
+  "duplicate_sample_keys": 0,
+  "published_png_inventory_matches_valid_rows": true,
+  "passed": true
+}

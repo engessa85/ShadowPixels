@@ -1,0 +1,2 @@
+mse,psnr_db,ssim,changed_pixels,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+11358.697291056314,7.577518351044857,0.16503922510410776,65536,250,False,False,False

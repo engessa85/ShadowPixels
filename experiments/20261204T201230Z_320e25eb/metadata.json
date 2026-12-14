@@ -1,0 +1,8 @@
+{
+  "kind": "rx",
+  "python": "3.13.3",
+  "settings": {
+    "bytes": 6,
+    "crc32_pass": true
+  }
+}

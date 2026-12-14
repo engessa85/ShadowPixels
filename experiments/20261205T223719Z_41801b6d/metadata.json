@@ -1,0 +1,7 @@
+{
+  "kind": "tx",
+  "python": "3.13.3",
+  "settings": {
+    "message_bytes": 50
+  }
+}

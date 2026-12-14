@@ -1,0 +1,184 @@
+{
+  "seed": 42,
+  "conditions": [
+    [
+      "008_bytes",
+      8,
+      false
+    ],
+    [
+      "041_bytes",
+      41,
+      false
+    ],
+    [
+      "100_bytes",
+      100,
+      false
+    ],
+    [
+      "001_percent",
+      1,
+      true
+    ],
+    [
+      "005_percent",
+      5,
+      true
+    ],
+    [
+      "010_percent",
+      10,
+      true
+    ],
+    [
+      "025_percent",
+      25,
+      true
+    ],
+    [
+      "050_percent",
+      50,
+      true
+    ],
+    [
+      "075_percent",
+      75,
+      true
+    ],
+    [
+      "100_percent",
+      100,
+      true
+    ]
+  ],
+  "patterns": {
+    "train": [
+      "Please bring the {object} to the {place} before {hour}.",
+      "Tomorrow we will check the {object} and meet at the {place}.",
+      "Keep a note of the {object} until the group returns at {hour}."
+    ],
+    "val": [
+      "During the workshop, place the {object} near the {place}.",
+      "After the lesson, compare the {object} with the record from {hour}.",
+      "Our next appointment is at {hour}. Bring the {object}."
+    ],
+    "test": [
+      "Remember where the {object} was stored after our visit to the {place}.",
+      "When the clock reads {hour}, leave the {object} beside the {place}.",
+      "Everyone received a copy of the notes on the {object} at {hour}."
+    ]
+  },
+  "short_patterns": {
+    "train": [
+      "Call me.",
+      "All set.",
+      "Go ahead",
+      "No rush.",
+      "Meet me.",
+      "On time."
+    ],
+    "val": [
+      "I'm out.",
+      "Good job",
+      "Try this",
+      "Keep it.",
+      "Over now"
+    ],
+    "test": [
+      "I'm home",
+      "See you!",
+      "Go first",
+      "Well met",
+      "Hold on."
+    ]
+  },
+  "words": [
+    [
+      "notebook",
+      "blue folder",
+      "map",
+      "camera",
+      "reading list",
+      "spare cable",
+      "toolbox"
+    ],
+    [
+      "library",
+      "lab",
+      "front desk",
+      "station",
+      "meeting room",
+      "garden gate"
+    ],
+    [
+      "nine",
+      "ten",
+      "noon",
+      "three",
+      "five"
+    ]
+  ],
+  "sources": [
+    {
+      "source_id": "DIV2K_0004",
+      "source_filename": "0004.png",
+      "source_member": "DIV2K_train_HR/0004.png",
+      "source_sha256": "6675cdedc1665477fd40ea026080083244aab895012e2571383661c1d5614776",
+      "source_width": 2040,
+      "source_height": 1344,
+      "cover_pixels_sha256": "d221d4dd0435b0ef228ed53df729bd3739f2be431030c75b1c47eeb9a4e486cf",
+      "prepared_dhash": "ddf4cff466e4dcff",
+      "split": "train",
+      "prepared_filename": "train/cover/DIV2K_0004_cover.png"
+    },
+    {
+      "source_id": "DIV2K_0002",
+      "source_filename": "0002.png",
+      "source_member": "DIV2K_train_HR/0002.png",
+      "source_sha256": "82325cea74c2cd4681f69a10e36ba15c896d99ec47dc2c687ef07f7497781e09",
+      "source_width": 2040,
+      "source_height": 1848,
+      "cover_pixels_sha256": "70b894091071450ac1af7351c65e31fb0a07f24d54f66dd3058403b8a02304f3",
+      "prepared_dhash": "80f0f0edfbd0fc63",
+      "split": "train",
+      "prepared_filename": "train/cover/DIV2K_0002_cover.png"
+    },
+    {
+      "source_id": "DIV2K_0003",
+      "source_filename": "0003.png",
+      "source_member": "DIV2K_train_HR/0003.png",
+      "source_sha256": "ca9df4e0b258dee3ca63182e7204096818356a63e44f7c6eb3a632ca91516eb3",
+      "source_width": 2040,
+      "source_height": 1356,
+      "cover_pixels_sha256": "86f9886a2b584172d139a2709cdc342589b045ba7efee40499ac4c0db8cff818",
+      "prepared_dhash": "f8f8b43436cedbf8",
+      "split": "train",
+      "prepared_filename": "train/cover/DIV2K_0003_cover.png"
+    },
+    {
+      "source_id": "DIV2K_0005",
+      "source_filename": "0005.png",
+      "source_member": "DIV2K_train_HR/0005.png",
+      "source_sha256": "480d3a479aa5e317b070a952a75162974622ee7c2518fbf6327432151cbc3fba",
+      "source_width": 1608,
+      "source_height": 2040,
+      "cover_pixels_sha256": "2af382f67257562ca3d0f10142a474d107f5c56a067d7b7e10fea737778a89b2",
+      "prepared_dhash": "1b1b1a5adf9bdbda",
+      "split": "val",
+      "prepared_filename": "val/cover/DIV2K_0005_cover.png"
+    },
+    {
+      "source_id": "DIV2K_0001",
+      "source_filename": "0001.png",
+      "source_member": "DIV2K_train_HR/0001.png",
+      "source_sha256": "cdb20d7a462744c269d8e197f735c7bc42e7cda367a940a9b7bc27803b1c8619",
+      "source_width": 2040,
+      "source_height": 1404,
+      "cover_pixels_sha256": "a0ce794ea280c0c6e89f034da00abadb786f8eea6e4ce9204488d749f394b397",
+      "prepared_dhash": "294b00612273a293",
+      "split": "test",
+      "prepared_filename": "test/cover/DIV2K_0001_cover.png"
+    }
+  ]
+}

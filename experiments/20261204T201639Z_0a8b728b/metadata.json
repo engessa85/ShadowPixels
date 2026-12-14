@@ -1,0 +1,8 @@
+{
+  "kind": "demo",
+  "python": "3.13.3",
+  "settings": {
+    "message_bytes": 16,
+    "cnn_completed": true
+  }
+}

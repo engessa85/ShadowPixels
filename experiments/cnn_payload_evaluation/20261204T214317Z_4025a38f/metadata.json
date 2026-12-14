@@ -1,0 +1,116 @@
+{
+  "kind": "cnn_payload_evaluation",
+  "python": "3.13.3",
+  "settings": {
+    "model": "models/residual_bn090_best.keras",
+    "checkpoint_sha256": "c0e71abdb0a2e72cc0e79624ae021493f78d74ff5e4959384da8b8369e9afb65",
+    "original_cnn_regression": {
+      "reference": "experiments/20261204T205348Z_1ca9432a",
+      "prediction_matches": 30,
+      "max_absolute_stego_score_difference": 6.854534149169922e-07,
+      "accuracy": 0.8,
+      "precision": 0.7368421052631579,
+      "recall": 0.9333333333333333,
+      "f1": 0.8235294117647058,
+      "confusion_matrix": [
+        [
+          10,
+          5
+        ],
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    "training_splits": {
+      "train": {
+        "cover": 70,
+        "stego": 70,
+        "total": 140,
+        "message_bytes_range": [
+          1163,
+          5344
+        ],
+        "slot_usage_percent_range_including_header": [
+          49.9886,
+          50.0
+        ]
+      },
+      "val": {
+        "cover": 15,
+        "stego": 15,
+        "total": 30,
+        "message_bytes_range": [
+          3298,
+          4673
+        ],
+        "slot_usage_percent_range_including_header": [
+          49.9892,
+          50.0
+        ]
+      },
+      "test": {
+        "cover": 15,
+        "stego": 15,
+        "total": 30,
+        "message_bytes_range": [
+          3750,
+          4302
+        ],
+        "slot_usage_percent_range_including_header": [
+          49.9891,
+          50.0
+        ]
+      }
+    },
+    "original_target_slot_fraction_including_header": 0.5,
+    "header_bits": 96,
+    "class_mapping": {
+      "0": "Cover",
+      "1": "Stego"
+    },
+    "classification_threshold": 0.5,
+    "input_shape": [
+      256,
+      256,
+      3
+    ],
+    "preprocessing": "Decode lossless RGB PNG; float32 at 0\u2013255; internal blue-channel residual filter; training=False",
+    "conditions": {
+      "Fixed bytes": [
+        8,
+        100
+      ],
+      "Capacity percent": [
+        1,
+        5,
+        10,
+        25,
+        50,
+        75,
+        100
+      ]
+    },
+    "zero_payload": "Original cover without a header",
+    "percentage_rounding": "Floor to whole bytes using capacity after the 96-bit header",
+    "message_pattern_ascii": "Image steganography hides secret messages inside digital images. The adaptive method selects suitable blue channel bits to store text. This experiment measures image quality as the hidden text size increases. ",
+    "test_covers": [
+      "0804.png",
+      "0805.png",
+      "0812.png",
+      "0814.png",
+      "0815.png",
+      "0818.png",
+      "0829.png",
+      "0832.png",
+      "0836.png",
+      "0855.png",
+      "0870.png",
+      "0876.png",
+      "0882.png",
+      "0887.png",
+      "0895.png"
+    ]
+  }
+}

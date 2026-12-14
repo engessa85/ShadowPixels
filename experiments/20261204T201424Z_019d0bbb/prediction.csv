@@ -1,0 +1,2 @@
+stego_score,cover_score,predicted,label
+0.6862679123878479,0.3137320876121521,1,Stego

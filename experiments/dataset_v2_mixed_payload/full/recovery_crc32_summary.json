@@ -1,0 +1,9 @@
+{
+  "requested": 5000,
+  "valid": 5000,
+  "skipped": 0,
+  "failed": 0,
+  "message_recovery_passed": 5000,
+  "crc32_passed": 5000,
+  "channel_verification_passed": 5000
+}

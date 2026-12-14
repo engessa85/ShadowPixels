@@ -1,0 +1,28 @@
+{
+  "kind": "cnn_integration_regression",
+  "python": "3.13.3",
+  "settings": {
+    "model": "residual_bn090_best.keras",
+    "checkpoint_sha256": "c0e71abdb0a2e72cc0e79624ae021493f78d74ff5e4959384da8b8369e9afb65",
+    "tensorflow": "2.22.0",
+    "threshold": 0.5,
+    "class_mapping": {
+      "0": "Cover",
+      "1": "Stego"
+    },
+    "input_shape": [
+      256,
+      256,
+      3
+    ],
+    "inference_dtype": "float32",
+    "observed_pixel_range": [
+      0,
+      255
+    ],
+    "notebook_rgb_inputs_matched": 30,
+    "model_preprocessing": "Fixed blue-channel high-pass convolution and tanh",
+    "external_normalization": false,
+    "training": false
+  }
+}

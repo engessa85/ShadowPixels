@@ -1,0 +1,7 @@
+{
+  "kind": "quality",
+  "python": "3.13.3",
+  "settings": {
+    "psnr_target_db": 40
+  }
+}

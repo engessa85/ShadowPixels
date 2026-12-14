@@ -1,0 +1,15 @@
+{
+  "mse": 0.0014292399088541667,
+  "psnr_db": 76.57975226306192,
+  "ssim": 0.999999626689324,
+  "changed_pixels": 102,
+  "max_blue_change": 3,
+  "red_unchanged": true,
+  "green_unchanged": true,
+  "blue_upper_bits_unchanged": true,
+  "tx_seconds": 0.0006390998605638742,
+  "rx_seconds": 0.046291699865832925,
+  "bytes_match": true,
+  "crc32_pass": true,
+  "stego_score_change_pp": 0.0026226043701171875
+}

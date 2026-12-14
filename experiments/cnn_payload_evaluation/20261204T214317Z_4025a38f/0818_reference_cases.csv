@@ -1,0 +1,4 @@
+example,png_path,message_bytes,actual_payload_percent,cover_score,stego_score,predicted_class,crc32_status,message_recovery_status,channel_verification_status,changed_pixels
+Original cover,evidence/dataset_100/test/cover/0818.png,0,0.0,0.9115883633494377,0.08841163665056229,Cover,Not applicable,Not applicable,Passed,0
+Original test stego,evidence/dataset_100/test/stego/0818.png,4060,49.926217412690605,0.0440027117729187,0.9559972882270813,Stego,Passed,Passed,Passed,14312
+Saved local TX stego,experiments/20261204T212635Z_a8dda24b/stego.png,41,0.5041810132808657,0.911219134926796,0.08878086507320404,Cover,Passed,Passed in saved TX run,Passed,229

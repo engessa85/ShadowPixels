@@ -1,0 +1,14 @@
+{
+  "manifest_pngs_rechecked": 5500,
+  "original_source_pngs_rehashed": 500,
+  "source_inventory_count": 535,
+  "stego_records_rechecked": 5000,
+  "messages_derived_again": 5000,
+  "distinct_message_hashes": 4085,
+  "independent_full_extraction_checks": 30,
+  "v1_original_source_hashes_checked": 100,
+  "v1_original_source_hash_overlaps": 0,
+  "prior_experiment_cover_pngs_checked": 10,
+  "prior_experiment_cover_pixel_overlaps": [],
+  "report_graphs_verified_at_320_dpi": 3
+}
