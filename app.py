@@ -6,7 +6,7 @@ import streamlit as st
 import plotly.express as px
 from core.steganography import load_rgb, max_bytes, capacity_bits, embed, extract, png_bytes
 from core.image_quality import measure
-from core.performance import run
+from capacity_testing_ui import capacity_testing
 from core.cnn_detection import MODEL, load_model, predict
 from core.dataset_preparation import prepare_cover
 from core.evidence_manager import new_experiment
@@ -212,18 +212,7 @@ try:
                     else:
                         st.error(evidence_message)
     elif page=='Capacity Testing':
-        heading('Capacity and performance','Run actual TX/RX experiments and compare PSNR, SSIM and MSE.')
-        c=image_input('Cover image','cap'); custom=st.text_input('Custom sizes in bytes (optional, comma separated)','')
-        if c is not None:
-            st.metric('Maximum payload',max_bytes(c), border=True)
-            if st.button('Run capacity experiments',type='primary'):
-                sizes=[int(x.strip()) for x in custom.split(',')] if custom.strip() else None
-                with st.spinner('Running experiments…'): df=pd.DataFrame(list(run(c,sizes)))
-                st.session_state['cap_results']=df; save('capacity',{'sizes':df.text_bytes.tolist()},{'cover.png':png_bytes(c),'results.csv':df.to_csv(index=False).encode()})
-        if 'cap_results' in st.session_state:
-            df=st.session_state.cap_results; st.dataframe(df, width='stretch', alt='Payload sizes and measured image quality')
-            for y in ['psnr_db','ssim','mse','tx_seconds','rx_seconds']: graph(df,'text_bytes',y)
-            download('capacity_results.csv',df.to_csv(index=False).encode())
+        capacity_testing(DATA / 'test' / 'cover', ROOT / 'experiments', theme)
     elif page=='Complete System Demo':
         heading('Complete system demo','Embed, recover, measure and compare the CNN scores before and after embedding.')
         original = image_input('Cover image', 'demo', on_upload_change=reset_cover_confirmation)

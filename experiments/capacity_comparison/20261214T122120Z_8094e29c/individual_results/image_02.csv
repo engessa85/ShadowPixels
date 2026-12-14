@@ -1,0 +1,13 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_02,house.png,house.png,256,256,9864,Fixed size,8,0.0078125,8.0,0.08110300081103,75.05708650524524,0.999995594285965,0.0020294189453125,0.0005081999115645885,0.03052110003773123,71.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,100,0.09765625,100.0,1.013787510137875,69.43818552889346,0.9999775550657102,0.0074005126953125,0.0012261000229045749,0.03737529995851219,356.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,1024,1.0,1024.0,10.38118410381184,61.21030572520323,0.9995428791226111,0.0492095947265625,0.0068032999988645315,0.0287745000096038,3153.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,2048,2.0,2048.0,20.76236820762368,58.77076486369896,0.9990831749540257,0.08629862467447917,0.017867199960164726,0.03489769995212555,6288.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,4096,4.0,4096.0,41.52473641524736,55.840808383808294,0.9982322598572981,0.16943359375,0.05053739994764328,0.05305759992916137,12690.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,5120,5.0,5120.0,51.90592051905921,54.816367525110024,0.9978787996088362,0.214508056640625,0.0481981000630185,0.038854400045238435,16074.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Maximum,9864,9.6328125,9864.0,100.0,51.67197238232667,0.9965879016589777,0.4424692789713542,0.0966958999633789,0.038813100080005825,32556.0,True,True,Successful,,3.0,True,True,True
+image_02,house.png,house.png,256,256,9864,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 9,864-byte capacity.",,,,
+image_02,house.png,house.png,256,256,9864,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 9,864-byte capacity.",,,,
+image_02,house.png,house.png,256,256,9864,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 9,864-byte capacity.",,,,
+image_02,house.png,house.png,256,256,9864,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 9,864-byte capacity.",,,,
+image_02,house.png,house.png,256,256,9864,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 9,864-byte capacity.",,,,

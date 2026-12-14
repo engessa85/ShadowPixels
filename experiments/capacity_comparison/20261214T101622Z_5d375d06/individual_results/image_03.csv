@@ -1,0 +1,7 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_03,0818.png,0818.png,256,256,8132,Fixed size,0,0.0,,,,,,,,,,,Skipped,The Adaptive LSB engine requires a nonempty message.,,,,
+image_03,0818.png,0818.png,256,256,8132,Fixed size,8,0.0078125,8.0,0.09837678307919331,79.33495277798998,0.9999983455053026,0.0007578531901041666,0.0005474999779835343,0.026492799981497228,82.0,True,True,Successful,,3.0,True,True,True
+image_03,0818.png,0818.png,256,256,8132,Fixed size,100,0.09765625,100.0,1.2297097884899164,70.53218941285817,0.9999677400563467,0.0057525634765625,0.0015578999882563949,0.04202019999502227,456.0,True,True,Successful,,3.0,True,True,True
+image_03,0818.png,0818.png,256,256,8132,Fixed size,1024,1.0,1024.0,12.592228234136744,60.608502318635175,0.9992932832154403,0.056523640950520836,0.013996199995744973,0.024539000005461276,3813.0,True,True,Successful,,3.0,True,True,True
+image_03,0818.png,0818.png,256,256,8132,Maximum,8132,7.94140625,8132.0,100.0,52.025180083484834,0.9977209948557055,0.4079081217447917,0.08535100001608953,0.025213199958670884,28689.0,True,True,Successful,,3.0,True,True,True
+image_03,0818.png,0818.png,256,256,8132,Fixed size,10000,9.765625,,,,,,,,,,,Skipped,"Requested 10,000 bytes exceeds the 8,132-byte capacity.",,,,

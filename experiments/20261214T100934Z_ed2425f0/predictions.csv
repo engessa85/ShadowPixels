@@ -1,0 +1,3 @@
+image,expected_class,dimensions,stego_score,cover_score,predicted,label,processing_seconds,correct
+cover,Cover,256 × 256 RGB,0.34629011154174805,0.653709888458252,0,Cover,6.128240299993195,True
+stego,Stego,256 × 256 RGB,0.34712648391723633,0.6528735160827637,0,Cover,4.9478347999975085,False

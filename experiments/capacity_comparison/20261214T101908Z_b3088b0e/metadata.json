@@ -1,0 +1,13 @@
+{
+  "kind": "capacity_comparison",
+  "python": "3.13.3",
+  "settings": {
+    "references": {
+      "psnr_db": 40.0,
+      "ssim": 0.95,
+      "tx_seconds": 10.0,
+      "rx_seconds": 10.0,
+      "mse": 6.5025
+    }
+  }
+}

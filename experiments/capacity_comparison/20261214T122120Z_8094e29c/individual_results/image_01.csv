@@ -1,0 +1,13 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_01,clock.png,clock.png,256,256,7948,Fixed size,8,0.0078125,8.0,0.10065425264217413,78.16646934848754,0.9999979904442916,0.0009918212890625,0.0008472999325022101,0.029634100035764277,65.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,100,0.09765625,100.0,1.2581781580271767,70.89230816700736,0.999976313184105,0.0052947998046875,0.001713500008918345,0.030687900027260184,372.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,1024,1.0,1024.0,12.883744338198289,60.9820912690855,0.9993441813298644,0.0518646240234375,0.007229300099425018,0.025289200013503432,3643.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,2048,2.0,2048.0,25.767488676396578,58.30679556249222,0.9986960052662993,0.09602864583333333,0.011728900019079447,0.032012199983000755,7162.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,4096,4.0,4096.0,51.534977352793156,54.675936751275344,0.9973016870643363,0.2215576171875,0.038580500055104494,0.02342400001361966,14885.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,5120,5.0,5120.0,64.41872169099145,53.53765376860607,0.9967539242003703,0.2879486083984375,0.051144800032489,0.038086800021119416,18865.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Maximum,7948,7.76171875,7948.0,100.0,51.73862918205053,0.9960115914790274,0.43572998046875,0.10943060007411987,0.03750209999270737,28901.0,True,True,Successful,,3.0,True,True,True
+image_01,clock.png,clock.png,256,256,7948,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 7,948-byte capacity.",,,,
+image_01,clock.png,clock.png,256,256,7948,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 7,948-byte capacity.",,,,
+image_01,clock.png,clock.png,256,256,7948,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 7,948-byte capacity.",,,,
+image_01,clock.png,clock.png,256,256,7948,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 7,948-byte capacity.",,,,
+image_01,clock.png,clock.png,256,256,7948,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 7,948-byte capacity.",,,,

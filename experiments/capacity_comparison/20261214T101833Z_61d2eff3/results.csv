@@ -1,0 +1,4 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_01,0804.png,0804.png,256,256,8297,Fixed size,8,0.0078125,8,0.09642039291310112,79.42328690426835,0.9999982484071542,0.0007425944010416666,0.0008651999523863196,0.018279800016898662,54,True,True,Successful,,3,True,True,True
+image_01,0804.png,0804.png,256,256,8297,Fixed size,100,0.09765625,100,1.205254911413764,71.89176036658725,0.9999839805893792,0.004206339518229167,0.00217489997157827,0.02835459995549172,326,True,True,Successful,,3,True,True,True
+image_01,0804.png,0804.png,256,256,8297,Maximum,8297,8.1025390625,8297,100.0,51.964414538526434,0.9991121067350259,0.4136555989583333,0.08297459996538237,0.0315670000272803,28904,True,True,Successful,,3,True,True,True

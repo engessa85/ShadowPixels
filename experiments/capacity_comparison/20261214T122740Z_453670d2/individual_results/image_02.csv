@@ -1,0 +1,13 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_02,0802.png,0802.png,256,256,7394,Fixed size,8,0.0078125,8.0,0.10819583446037327,78.30219742038028,0.9999991180134252,0.0009613037109375,0.0005542999133467674,0.03280690009705722,77.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,100,0.09765625,100.0,1.352447930754666,70.26777078544552,0.999985517675292,0.006113688151041667,0.001662599970586598,0.031226000050082803,447.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,1024,1.0,1024.0,13.849066810927779,60.757177038329964,0.9996509939984938,0.054621378580729164,0.012948499992489815,0.017784200026653707,3894.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,2048,2.0,2048.0,27.698133621855558,57.83367555749206,0.9994321516323005,0.10708109537760417,0.0173687000060454,0.022900200099684298,7726.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,4096,4.0,4096.0,55.396267243711115,54.8765085872937,0.9988706466087488,0.21155802408854166,0.05196389998309314,0.0356328000780195,15147.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,5120,5.0,5120.0,69.2453340546389,53.879059147374015,0.9986158465297579,0.2661794026692708,0.06344420008827001,0.04065360000822693,18903.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Maximum,7394,7.220703125,7394.0,100.0,52.23417686626298,0.9979241955156534,0.3887430826822917,0.07583059999160469,0.026949700084514916,27351.0,True,True,Successful,,3.0,True,True,True
+image_02,0802.png,0802.png,256,256,7394,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 7,394-byte capacity.",,,,
+image_02,0802.png,0802.png,256,256,7394,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 7,394-byte capacity.",,,,
+image_02,0802.png,0802.png,256,256,7394,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 7,394-byte capacity.",,,,
+image_02,0802.png,0802.png,256,256,7394,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 7,394-byte capacity.",,,,
+image_02,0802.png,0802.png,256,256,7394,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 7,394-byte capacity.",,,,

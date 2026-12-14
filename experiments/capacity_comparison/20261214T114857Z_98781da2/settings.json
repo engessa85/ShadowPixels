@@ -1,0 +1,55 @@
+{
+  "experiment_id": "20261214T114857Z_98781da2",
+  "started_at_utc": "2026-12-14T11:48:57.795622+00:00",
+  "images": [
+    {
+      "image_id": "image_01",
+      "image_name": "0804.png",
+      "filename": "0804.png",
+      "width": 256,
+      "height": 256,
+      "max_text_bytes": 8297
+    }
+  ],
+  "requested_fixed_bytes": [
+    8,
+    100,
+    1024,
+    2048,
+    4096,
+    5120,
+    10240,
+    15360,
+    20480,
+    25600,
+    30720
+  ],
+  "include_maximum": true,
+  "references": {
+    "psnr_db": 40.0,
+    "ssim": 0.95,
+    "tx_seconds": 10.0,
+    "rx_seconds": 10.0,
+    "mse": 6.5025
+  },
+  "reference_lines_visible_in_app_at_run": true,
+  "export_x_scale": "Linear",
+  "export_y_scale": "Linear",
+  "export_view": "Full Reference View",
+  "bytes_per_kb": 1024,
+  "header_bits": 96,
+  "text_generation": "Repeat the fixed ASCII project paragraph and slice it to the requested byte count.",
+  "synthetic_ascii_text": "Image steganography hides secret messages inside digital images. The adaptive method selects suitable blue channel bits to store text. This experiment measures image quality as the hidden text size increases. ",
+  "timing_method": "TX and RX are single elapsed wall-clock measurements using time.perf_counter(). TX times embed(cover, message). RX times extract() after an in-memory PNG encode/decode and includes CRC32 verification. Payload generation, the PNG round trip, quality metrics and evidence I/O are outside the timed intervals.",
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "Pillow": "13.0.0",
+    "scikit-image": "0.26.0",
+    "matplotlib": "3.11.2",
+    "plotly": "6.9.0",
+    "streamlit": "1.68.0"
+  },
+  "limitations": "The engine requires a nonempty message. SSIM is unavailable if either image dimension is below three pixels. Identical images have infinite PSNR. Logarithmic figures omit nonpositive coordinates. Timings are individual measurements on this machine."
+}

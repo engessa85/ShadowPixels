@@ -1,0 +1,6 @@
+Metric,Reference,Measured,Meeting reference,Result
+PSNR (dB),Reference (40 dB),7,7,Met
+SSIM,Reference (0.95),7,7,Met
+MSE (pixel value²),Reference (6.5025),7,7,Met
+TX Time (s),Reference (10 s),7,7,Met
+RX Time (s),Reference (10 s),7,7,Met

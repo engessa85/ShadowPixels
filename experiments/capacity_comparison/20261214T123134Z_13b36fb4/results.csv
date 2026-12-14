@@ -1,0 +1,37 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,8,0.0078125,8.0,0.0975371860521824,78.37168601993356,0.9999982905218587,0.000946044921875,0.0008666999638080597,0.039054399938322604,69.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,100,0.09765625,100.0,1.21921482565228,70.91741196418336,0.9999807350550025,0.0052642822265625,0.001553799957036972,0.026905299979262054,406.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,1024,1.0,1024.0,12.484759814679347,61.110024856996496,0.9995073802464908,0.050359090169270836,0.008394099888391793,0.029552499996498227,3765.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,2048,2.0,2048.0,24.969519629358693,57.79567929746303,0.9989936067392474,0.10802205403645833,0.01628989994060248,0.02613550005480647,7453.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,4096,4.0,4096.0,49.939039258717386,54.90227038609774,0.9985784738291809,0.21030680338541666,0.042026299983263016,0.02194570004940033,14594.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,5120,5.0,5120.0,62.42379907339673,53.97148713070764,0.9983709955973419,0.2605743408203125,0.05023970000911504,0.038235199986957014,18181.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Maximum,8202,8.009765625,8202.0,100.0,51.94512650151645,0.9978443069163093,0.415496826171875,0.07460059993900359,0.026025999919511378,28946.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 8,202-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,8,0.0078125,8.0,0.1012530059486141,76.26674603254122,0.9999971466895717,0.0015360514322916667,0.0005671000108122826,0.02120339998509735,84.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,100,0.09765625,100.0,1.2656625743576762,69.91071034536972,0.999973279516523,0.0066375732421875,0.0015408000908792019,0.03139529994223267,441.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,1024,1.0,1024.0,12.960384761422604,60.55143155695944,0.99960776676719,0.057271321614583336,0.011110500083304942,0.03388269990682602,3687.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,2048,2.0,2048.0,25.92076952284521,57.53477226303851,0.9990941609266349,0.11471048990885417,0.018442499917000532,0.024958099937066436,7425.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,4096,4.0,4096.0,51.84153904569042,54.86795516852885,0.9983739966748324,0.21197509765625,0.05185370007529855,0.032307099900208414,14412.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,5120,5.0,5120.0,64.80192380711303,53.91673207744943,0.9981648766566601,0.2638804117838542,0.056759299943223596,0.037243900005705655,17893.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Maximum,7901,7.7158203125,7901.0,100.0,52.134137074309976,0.9977957593011789,0.3978017171223958,0.11389430006965995,0.06168980000074953,27781.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 7,901-byte capacity.",,,,
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,8,0.0078125,8.0,0.09740655059052722,77.68225052606667,0.9999996895510916,0.0011088053385416667,0.0008466000435873866,0.02419429994188249,79.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,100,0.09765625,100.0,1.2175818823815903,70.38867035049432,0.9999963146910676,0.005945841471354167,0.0014832000015303493,0.050515799899585545,396.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,1024,1.0,1024.0,12.468038475587484,60.942661714488395,0.9999088480919055,0.052337646484375,0.014722199994139373,0.048483400023542345,3660.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,2048,2.0,2048.0,24.936076951174968,58.011582130000164,0.9998151483601485,0.102783203125,0.03381659998558462,0.037751699914224446,7223.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,4096,4.0,4096.0,49.872153902349936,55.03818852362894,0.9996366881053449,0.203826904296875,0.06338599999435246,0.03987340000458062,14411.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,5120,5.0,5120.0,62.34019237793741,54.06618496440393,0.9995553504412694,0.2549540201822917,0.058161100023426116,0.022137799998745322,18007.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Maximum,8213,8.0205078125,8213.0,100.0,52.008479027476966,0.9991771844890464,0.4094797770182292,0.08128949999809265,0.03909090009983629,28786.0,True,True,Successful,,3.0,True,True,True
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 8,213-byte capacity.",,,,
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 8,213-byte capacity.",,,,
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 8,213-byte capacity.",,,,
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 8,213-byte capacity.",,,,
+image_03,Lion.png,Lion.png,256,256,8213,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 8,213-byte capacity.",,,,

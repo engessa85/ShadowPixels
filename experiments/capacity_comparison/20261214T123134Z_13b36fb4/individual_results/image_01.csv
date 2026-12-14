@@ -1,0 +1,13 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,8,0.0078125,8.0,0.0975371860521824,78.37168601993356,0.9999982905218587,0.000946044921875,0.0008666999638080597,0.039054399938322604,69.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,100,0.09765625,100.0,1.21921482565228,70.91741196418336,0.9999807350550025,0.0052642822265625,0.001553799957036972,0.026905299979262054,406.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,1024,1.0,1024.0,12.484759814679347,61.110024856996496,0.9995073802464908,0.050359090169270836,0.008394099888391793,0.029552499996498227,3765.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,2048,2.0,2048.0,24.969519629358693,57.79567929746303,0.9989936067392474,0.10802205403645833,0.01628989994060248,0.02613550005480647,7453.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,4096,4.0,4096.0,49.939039258717386,54.90227038609774,0.9985784738291809,0.21030680338541666,0.042026299983263016,0.02194570004940033,14594.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,5120,5.0,5120.0,62.42379907339673,53.97148713070764,0.9983709955973419,0.2605743408203125,0.05023970000911504,0.038235199986957014,18181.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Maximum,8202,8.009765625,8202.0,100.0,51.94512650151645,0.9978443069163093,0.415496826171875,0.07460059993900359,0.026025999919511378,28946.0,True,True,Successful,,3.0,True,True,True
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 8,202-byte capacity.",,,,
+image_01,butterfly.png,butterfly.png,256,256,8202,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 8,202-byte capacity.",,,,

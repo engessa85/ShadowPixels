@@ -1,0 +1,2 @@
+Images selected,Images tested,Requested experiments,Successful experiments,Skipped experiments,Failed experiments,Message recovery rate (%),Minimum PSNR (dB),Minimum SSIM,Maximum MSE (pixel value²),Maximum TX Time (s),Maximum RX Time (s)
+3,3,36,21,15,0,100.0,51.99372321148115,0.9979241955156534,0.4108734130859375,0.19909130001906306,0.0406391000142321

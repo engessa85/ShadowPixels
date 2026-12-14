@@ -1,0 +1,20 @@
+{
+  "kind": "capacity_report_figures",
+  "python": "3.13.3",
+  "settings": {
+    "source_experiment": "20261214T123134Z_13b36fb4",
+    "references": {
+      "psnr_db": 40.0,
+      "ssim": 0.95,
+      "tx_seconds": 10.0,
+      "rx_seconds": 10.0,
+      "mse": 6.5025
+    },
+    "saved_at_utc": "2026-12-14T12:32:46.665438+00:00",
+    "export_x_scale": "Linear",
+    "export_views": [
+      "Full Reference View",
+      "Auto Zoom View"
+    ]
+  }
+}

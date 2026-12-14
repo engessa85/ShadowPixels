@@ -1,0 +1,13 @@
+image_id,image_name,filename,width,height,max_text_bytes,request,text_bytes,text_kb,embedded_text_bytes,capacity_usage_pct,psnr_db,ssim,mse,tx_seconds,rx_seconds,changed_pixels,bytes_match,crc32_pass,status,reason,max_blue_change,red_unchanged,green_unchanged,blue_upper_bits_unchanged
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,8,0.0078125,8.0,0.1012530059486141,76.26674603254122,0.9999971466895717,0.0015360514322916667,0.0005671000108122826,0.02120339998509735,84.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,100,0.09765625,100.0,1.2656625743576762,69.91071034536972,0.999973279516523,0.0066375732421875,0.0015408000908792019,0.03139529994223267,441.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,1024,1.0,1024.0,12.960384761422604,60.55143155695944,0.99960776676719,0.057271321614583336,0.011110500083304942,0.03388269990682602,3687.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,2048,2.0,2048.0,25.92076952284521,57.53477226303851,0.9990941609266349,0.11471048990885417,0.018442499917000532,0.024958099937066436,7425.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,4096,4.0,4096.0,51.84153904569042,54.86795516852885,0.9983739966748324,0.21197509765625,0.05185370007529855,0.032307099900208414,14412.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,5120,5.0,5120.0,64.80192380711303,53.91673207744943,0.9981648766566601,0.2638804117838542,0.056759299943223596,0.037243900005705655,17893.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Maximum,7901,7.7158203125,7901.0,100.0,52.134137074309976,0.9977957593011789,0.3978017171223958,0.11389430006965995,0.06168980000074953,27781.0,True,True,Successful,,3.0,True,True,True
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,10240,10.0,,,,,,,,,,,Skipped,"Requested 10,240 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,15360,15.0,,,,,,,,,,,Skipped,"Requested 15,360 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,20480,20.0,,,,,,,,,,,Skipped,"Requested 20,480 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,25600,25.0,,,,,,,,,,,Skipped,"Requested 25,600 bytes exceeds the 7,901-byte capacity.",,,,
+image_02,Cheetah.png,Cheetah.png,256,256,7901,Fixed size,30720,30.0,,,,,,,,,,,Skipped,"Requested 30,720 bytes exceeds the 7,901-byte capacity.",,,,
